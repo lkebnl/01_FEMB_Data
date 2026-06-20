@@ -1,0 +1,5 @@
+.venv/
+renew/
+.idea/
+*.png
+__pycache__/
